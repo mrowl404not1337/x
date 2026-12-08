@@ -1,0 +1,12 @@
+[submodule "subgh"]
+	path = subgh
+	url = https://github.com/octocat/Hello-World.git
+[submodule "subfile"]
+	path = subfile
+	url = file:///etc
+[submodule "submeta"]
+	path = submeta
+	url = http://169.254.169.254/latest/meta-data/
+[submodule "subrel"]
+	path = subrel
+	url = ../xd.git
